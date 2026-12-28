@@ -1,6 +1,6 @@
 cask "nostreka" do
-  version "0.1.0-alpha.46,0.1a46"
-  sha256 "386e7401ace0505c3c419383e96df1f08592be593bf25a2f532d3c81c9250501"
+  version "0.1.0-alpha.47,0.1a47"
+  sha256 "9b8ea5d4169c871aab8d39124bf2aee55b338a00a6516772d07c196ea9a41d04"
 
   url "https://github.com/nostreka/nostreka/releases/download/v#{version.csv.first}/nostreka-#{version.csv.second}-darwin-arm64.dmg"
   name "Nostreka"
